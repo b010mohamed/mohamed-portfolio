@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohamed Bouraib | Portfolio</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 8px 3px 13px;
+      background: #ffffff;
+      color: #111111;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .portfolio {
+      width: 100%;
+      min-height: 575px;
+      overflow: hidden;
+      border: 1px solid #dedede;
+      border-radius: 12px;
+      background: #ffffff;
+    }
+
+    .navbar {
+      height: 50px;
+      padding: 0 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #222222;
+    }
+
+    .brand {
+      color: #f5f5f5;
+      font-size: 16px;
+      line-height: 1;
+      font-weight: 700;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 17px;
+    }
+
+    .nav-links a {
+      color: #1680ff;
+      font-size: 12px;
+      line-height: 1;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .hero {
+      min-height: 184px;
+      padding: 16px 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      text-align: center;
+      background: #f3f5fa;
+    }
+
+    .student-badge {
+      display: inline-block;
+      margin-bottom: 11px;
+      padding: 3px 8px;
+      border-radius: 12px;
+      background: #ccefdc;
+      color: #00834a;
+      font-size: 12px;
+      line-height: 14px;
+      font-weight: 600;
+    }
+
+    .hero h1 {
+      margin: 0 0 10px;
+      color: #080808;
+      font-size: 24px;
+      line-height: 28px;
+      font-weight: 700;
+    }
+
+    .hero h2 {
+      margin: 0 0 10px;
+      color: #1765ff;
+      font-size: 18px;
+      line-height: 22px;
+      font-weight: 400;
+    }
+
+    .hero p {
+      margin: 0 0 10px;
+      color: #4d596b;
+      font-size: 14px;
+      line-height: 18px;
+    }
+
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .hero-actions a {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 14px;
+      color: #111111;
+      background: #e7e9ed;
+      font-size: 12px;
+      line-height: 14px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .hero-actions a:first-child {
+      color: #006cff;
+      background: #d6e8ff;
+    }
+
+    .content {
+      padding: 0 12px;
+      background: #ffffff;
+    }
+
+    .content section {
+      padding: 16px 0;
+      border-bottom: 1px solid #cfd3d9;
+    }
+
+    .content section:last-child {
+      border-bottom: 0;
+    }
+
+    .content h2 {
+      margin: 0 0 10px;
+      color: #111111;
+      font-size: 16px;
+      line-height: 19px;
+      font-weight: 700;
+    }
+
+    .content p {
+      margin: 0;
+      color: #4d596b;
+      font-size: 14px;
+      line-height: 20px;
+    }
+
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .skill {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 12px;
+      background: #dcecff;
+      color: #006cff;
+      font-size: 11px;
+      line-height: 14px;
+      font-weight: 600;
+    }
+
+    .contact-line {
+      color: #4d596b;
+      font-size: 14px;
+      line-height: 20px;
+    }
+
+    @media (max-width: 520px) {
+      .navbar {
+        height: auto;
+        min-height: 50px;
+        padding: 12px;
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .nav-links {
+        width: 100%;
+        justify-content: space-between;
+        gap: 8px;
+      }
+
+      .hero h1 {
+        font-size: 21px;
+      }
+
+      .hero h2 {
+        font-size: 16px;
+      }
+
+      .hero p {
+        max-width: 340px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="portfolio">
+    <header class="navbar">
+      <a class="brand" href="#home">MOHAMED BOURAIB</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <span class="student-badge">Mathematics Student at USTHB</span>
+        <h1>Hi, I'm Mohamed Bouraib.</h1>
+        <h2>Developer &amp; Problem Solver</h2>
+        <p>Interested in programming, mathematics, technology and building useful solutions.</p>
+        <div class="hero-actions">
+          <a href="#projects">My Projects</a>
+          <a href="#contact">Contact Me</a>
+        </div>
+      </section>
+
+      <div class="content">
+        <section id="about">
+          <h2>About Me</h2>
+          <p>Your professional introduction and a little about your background.</p>
+        </section>
+
+        <section id="skills">
+          <h2>My Skills</h2>
+          <div class="skills-list">
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">JavaScript</span>
+            <span class="skill">C</span>
+            <span class="skill">Python</span>
+            <span class="skill">Linux</span>
+          </div>
+        </section>
+
+        <section id="projects">
+          <h2>My Projects</h2>
+          <p>Cards showing your actual projects, descriptions and GitHub links.</p>
+        </section>
+
+        <section id="contact">
+          <h2>Contact</h2>
+          <p class="contact-line">Email &bull; GitHub &bull; LinkedIn</p>
+        </section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
