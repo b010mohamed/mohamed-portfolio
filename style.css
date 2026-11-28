@@ -125,6 +125,11 @@ hr {
     background-color: #b6b8bb;
 }
 
+.about .parent{
+    display: flex;
+    gap: 30px;
+}
+
 .about h1 {
     margin-bottom: 20px;
     font-size: 35px;
@@ -132,14 +137,14 @@ hr {
 }
 
 .about .block1 {
-    background-color: #2dd7df;
+    background-color: #2a7ff7;
     color: #fff;
     padding: 20px;
     width: fit-content;
     line-height: 1.5;
     margin-bottom: 10px;
-    
-    /* width: 500px; */
+    width: 400px;
+    border-radius: 10px;
 }
 
 .about .block1 p {
@@ -164,5 +169,14 @@ hr {
 
     section.badge h2 {
         font-size: 20px;
+    }
+}
+
+@media (max-width: 900px) {
+    .about .parent{
+        flex-direction: column;
+    }
+    .about .parent .block1{
+        width: min(400px, 100%);
     }
 }
