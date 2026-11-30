@@ -127,7 +127,7 @@ hr {
 
 .about .parent{
     display: flex;
-    gap: 30px;
+    gap: 20px;
 }
 
 .about h1 {
@@ -152,7 +152,7 @@ hr {
     font-size: 17px;
 }
 
-@media (max-width: 400px) {
+@media (max-width: 480px) {
     nav ul {
         display: none;
     }
