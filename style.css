@@ -127,7 +127,7 @@ hr {
 
 .about .parent{
     display: flex;
-    gap: 20px;
+    gap: 10px;
 }
 
 .about h1 {
