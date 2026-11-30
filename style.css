@@ -11,14 +11,15 @@
     /* outline: 1px solid black; */
 }
 
-/* #2a7ff7 */
+/* #2a7ff7 *
 body {
     height: 100vh;
 }
-
+*/
 main {
     width: 95%;
-    margin: 100px auto;
+    margin: 0 auto;
+    margin-top: 100px;
 }
 
 nav {
