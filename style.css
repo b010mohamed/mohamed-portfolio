@@ -88,7 +88,7 @@ section.badge h1 {
     font-size: 14px;
 } */
 section.badge h2 {
-    color: #2a7ff7;
+    color: #246fdd;
     font-size: 18px;
     font-weight: 500;
     font-size: 30px;
@@ -138,7 +138,7 @@ hr {
 }
 
 .about .block1 {
-    background-color: #2a7ff7;
+    background-color: #246fdd;
     color: #fff;
     padding: 20px;
     width: fit-content;
