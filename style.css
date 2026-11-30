@@ -127,7 +127,7 @@ hr {
 
 .about .parent{
     display: flex;
-    gap: 10px;
+    gap: 20px;
 }
 
 .about h1 {
@@ -175,6 +175,7 @@ hr {
 @media (max-width: 900px) {
     .about .parent{
         flex-direction: column;
+        gap: 0;
     }
     .about .parent .block1{
         width: min(400px, 100%);
