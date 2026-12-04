@@ -137,7 +137,8 @@ hr {
     font-weight: 600;
 }
 
-.about .block {
+.about .block, 
+.block {
     background-color: #246fdd;
     color: #fff;
     padding: 20px;
@@ -148,7 +149,8 @@ hr {
     border-radius: 10px;
 }
 
-.about .block p {
+.about .block p, 
+.block p{
     margin-left: 40px;
     font-size: 17px;
 }
@@ -178,7 +180,8 @@ hr {
         flex-direction: column;
         gap: 0;
     }
-    .about .parent .block{
+    .about .parent .block,   
+    .block{
         width: min(400px, 100%);
     }
 }
