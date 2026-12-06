@@ -16,6 +16,10 @@ body {
     height: 100vh;
 }
 */
+a{
+    color: inherit;
+    text-decoration: none;
+}
 main {
     width: 95%;
     margin: 0 auto;
@@ -155,6 +159,10 @@ hr {
     font-size: 17px;
 }
 
+.contact .block{
+    width: 570px;
+}
+
 @media (max-width: 480px) {
     nav ul {
         display: none;
@@ -183,5 +191,8 @@ hr {
     .about .parent .block,   
     .block{
         width: min(400px, 100%);
+    }
+    .contact .block{
+        width: min(100%, 400px);
     }
 }
